@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./headeer.css">
+</head>
+<body>
+    <div class="bg">
+        <div class="header"> 
+            <ul>
+                <li><a href="#info">home</a></li>
+                <li><a href="#about">about me</a></li>
+                <li><a href="#contact">contact</a></li>
+                <li><a href="#skills">skills</a></li>
+            </ul>
+        </div>
+        <div class="info">
+            <div class="hi"><p>Software Engineer</p>
+                <h1>Hello,I'm <span>Vidyashree P</span> <br>  Iam from AIML background</h1></div>
+                
+            <div class="img"><img src="./WhatsApp Image 2025-10-23 at 19.52.59_ff16bdd1.jpg" alt=""></div>
+            </div>  
+            
+    </div>
+     <div id="about">
+        <div class="con1"></div>
+        <div class="con2"><h1 class="sub-title">About Me</h1>
+                    <p>Hello,I'm Vidyashree P.I have completed the My Degree in the B.E Computer Science and Engineering in SJCIT.
+                        I'm a Software Engineer.I love to work on web designing and development.I have good knowledge in HTML,CSS,JavaScript,Python and Django Framework.
+                        I am a quick learner and I am open to new ideas and concepts. I am a hardworking person and I always try to give my best in whatever I do.
+                        I am a team player and I can work in a team as well as individual.I am looking forward to work in a challenging environment where I can enhance my skills and knowledge.
+                    </p>
+                    <div class="tab-tilte">
+                      <p class="tab-links active-link " onclick="opentab('skilss')">Skills</p> 
+                      <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                      <p class="tab-links" onclick="opentab('education')">Education</p> 
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Python</span><br>Full Stack</li>
+                            <li><span>ORACLE</span><br>SQL</li>
+                            <li><span>Web Development</span><br>Web app Development</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2025-Current</span><br>Python Full Stack</li>
+                            <li><span>2024</span><br>Data Science in ML</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2021-2025</span><br>B.E CSE(AIML) in SJCIT in chikkaballapura</li>
+                            <li><span>2019-2021</span><br>PU in Vijaya pu collage in vijayapura</li>
+                            <li><span>2019</span><br>CBSE in S.V.V.N in urataagrahara(kolar)</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+                </div>
+        
+    </div>
+
+
+    <script>
+    var tablinks=document.getElementsByClassName("tab-links");
+    var tabcontents=document.getElementsByClassName("tab-contents");
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Works</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="./Screenshot 2025-10-24 065305.png">
+                <div class="layer">
+                    <h3>powerbi dashboard</h3>
+                    <p>bts tickets analysis dashboard</p>
+                    <a href="#">Link Here</a>
+                </div>
+            </div>
+             <div class="work">
+                <img src="./qs.png">
+                <div class="layer">
+                    <h3>quick search</h3>
+                    <p>This is a quick search website creating by using simple Html & Css.</p>
+                    <a href="#">Link Here</a>
+                </div>
+            </div>
+             <div class="work">
+                <div class="plus"><img src="./more.png" alt=""></div>
+                
+            </div> 
+             
+        </div>
+        <a href="#" class="btn">See More</a>
+    </div>
+</div>
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact</h1>
+                <p>✉️vidyashreeparamesh@gmail.com</p>
+                <p>📞+91 9353898070</p>
+                
+               <a href="./vidyashree resume.docx" class="btn btn2" onclick="btn()">Download Cv</a>
+               <div class="social-icons">
+                    <a href="https://www.instagram.com/vidyashree5481?igsh=YXlvanhtZzNsaWdq"><img src="./insta.png" alt="insatgram"></a>
+                    <a href="#"><img src="./teligram.png"alt="telegram"></a>
+                    <a href="https://github.com/vidyashreeparamesh-ctrl/vidyashree"><img src="./git.png" alt="github"></a>
+                    <a href="https://www.linkedin.com/in/vidyashreeparamesh"><img src="./3536505.png" alt="linkedin"></a>
+                </div> 
+            </div>
+            
+    <div class="copyright">
+        <p>Copyright &copy; vidyashree p 2025 </p>
+    </div>
+</div>
+
+<script>
+function btn() {
+    alert("Your CV download will start shortly!");
+}
+</script>
+</body>
+</html>
